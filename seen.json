@@ -965,6 +965,7 @@
     "377566",
     "377572",
     "377574",
+    "377575",
     "377578",
     "377581",
     "377582",
@@ -1019,6 +1020,7 @@
     "378444",
     "378494",
     "378555",
+    "378607",
     "378609",
     "378611",
     "378657",
@@ -1101,6 +1103,9 @@
     "382577",
     "382656",
     "382725",
+    "382785",
+    "382787",
+    "382849",
     "382885",
     "382907",
     "383122",
@@ -1114,6 +1119,7 @@
     "384003",
     "384224",
     "384374",
+    "384391",
     "384436",
     "385037",
     "385231",
@@ -2905,7 +2911,7 @@
       "version": "1.1.0.0"
     },
     "365419": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Southern Lands",
       "version": "1.0.0.0"
     },
@@ -3126,7 +3132,7 @@
       "version": "1.0.0.0"
     },
     "368672": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Animal Planner",
       "version": "2.0.0.2"
     },
@@ -3721,7 +3727,7 @@
       "version": "1.0.0.0"
     },
     "372331": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Pöttinger Jumbo Pack",
       "version": "1.0.0.0"
     },
@@ -3780,7 +3786,7 @@
       "version": "1.0.0.0"
     },
     "372553": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Fortschritt ST961 Forklift",
       "version": "1.0.0.0"
     },
@@ -4949,7 +4955,7 @@
       "version": "1.0.0.0"
     },
     "375569": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Vehicle Wash Bay",
       "version": "1.0.0.0"
     },
@@ -5362,7 +5368,7 @@
       "version": "1.0.0.0"
     },
     "376545": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Big Modern Bavarian Cow Barn",
       "version": "1.0.0.0"
     },
@@ -5552,7 +5558,7 @@
       "version": "1.2.0.0"
     },
     "376975": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Fruit Trees",
       "version": "1.0.0.0"
     },
@@ -5622,7 +5628,7 @@
       "version": "1.0.0.1"
     },
     "377181": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Angeliter Land 2.0",
       "version": "1.0.0.0"
     },
@@ -5772,7 +5778,7 @@
       "version": "1.0.0.0"
     },
     "377496": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Delivery Points",
       "version": "1.0.0.0"
     },
@@ -5822,7 +5828,7 @@
       "version": "1.0.0.0"
     },
     "377554": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Farm Service Center Advanced",
       "version": "1.0.0.0"
     },
@@ -5844,6 +5850,11 @@
     "377574": {
       "last_marker": "",
       "title": "Liquid Storage Tanks",
+      "version": "1.0.0.0"
+    },
+    "377575": {
+      "last_marker": "NEW",
+      "title": "Witcombe Park Farm Buildings Pack",
       "version": "1.0.0.0"
     },
     "377578": {
@@ -5907,7 +5918,7 @@
       "version": "1.0.0.0"
     },
     "377736": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "LIZARD 5000",
       "version": "1.0.0.0"
     },
@@ -5987,7 +5998,7 @@
       "version": "1.0.0.0"
     },
     "378085": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Drone Helpers",
       "version": "1.0.0.0"
     },
@@ -6116,6 +6127,11 @@
       "title": "Smart Storage Hub",
       "version": "1.0.0.0"
     },
+    "378607": {
+      "last_marker": "NEW",
+      "title": "PÖTTINGER Eurotop 881 A",
+      "version": "1.0.0.0"
+    },
     "378609": {
       "last_marker": "",
       "title": "Gas Station Trigger",
@@ -6127,7 +6143,7 @@
       "version": "1.0.0.1"
     },
     "378657": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Lizard M-99 Planter",
       "version": "1.0.0.0"
     },
@@ -6182,7 +6198,7 @@
       "version": "1.0.0.0"
     },
     "378798": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Realistic Object Effects",
       "version": "1.0.0.0"
     },
@@ -6297,7 +6313,7 @@
       "version": "1.0.0.0"
     },
     "379408": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Crosetto NL14",
       "version": "1.0.0.0"
     },
@@ -6327,7 +6343,7 @@
       "version": "1.0.0.0"
     },
     "379567": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "AgroWest Map",
       "version": "1.0.0.0"
     },
@@ -6347,7 +6363,7 @@
       "version": "1.0.0.0"
     },
     "379732": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Slurry Calendar",
       "version": "1.0.0.0"
     },
@@ -6357,12 +6373,12 @@
       "version": "1.0.0.0"
     },
     "379810": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Juarez Small Trailer Pack",
       "version": "1.0.0.0"
     },
     "379811": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Lizard Small Trailer Pack",
       "version": "1.0.0.0"
     },
@@ -6377,7 +6393,7 @@
       "version": "1.0.0.0"
     },
     "379964": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Adjustable Top Links",
       "version": "1.0.0.0"
     },
@@ -6427,7 +6443,7 @@
       "version": "1.0.0.0"
     },
     "380286": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Real Clutch",
       "version": "1.0.0.0"
     },
@@ -6462,7 +6478,7 @@
       "version": "1.0.0.0"
     },
     "380824": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Fence Pack",
       "version": "1.0.0.0"
     },
@@ -6482,7 +6498,7 @@
       "version": "1.0.0.0"
     },
     "381745": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Modern House",
       "version": "1.0.0.0"
     },
@@ -6526,13 +6542,28 @@
       "title": "Lizard 185/80 R14C Wheels",
       "version": "1.0.0.0"
     },
+    "382785": {
+      "last_marker": "NEW",
+      "title": "KRONE EasyCut F Pack",
+      "version": "1.0.0.0"
+    },
+    "382787": {
+      "last_marker": "NEW",
+      "title": "KRONE EasyCut B Pack",
+      "version": "1.0.0.0"
+    },
+    "382849": {
+      "last_marker": "NEW",
+      "title": "Individual Lift",
+      "version": "1.0.0.0"
+    },
     "382885": {
       "last_marker": "",
       "title": "Pack Modulo Bonnel",
       "version": "1.0.0.0"
     },
     "382907": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Agrozet SA2-077 MARS-62",
       "version": "1.0.0.0"
     },
@@ -6591,8 +6622,13 @@
       "title": "Configurable Spreading Width",
       "version": "1.0.0.0"
     },
-    "384436": {
+    "384391": {
       "last_marker": "NEW",
+      "title": "Thievin Maral 210-230",
+      "version": "1.0.0.0"
+    },
+    "384436": {
+      "last_marker": "",
       "title": "Rydwan EURO A-750",
       "version": "1.0.0.0"
     },
